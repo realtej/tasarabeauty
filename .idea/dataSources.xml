@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="Tasara Beauty DB" uuid="a0de9695-9058-471d-9a30-73c7cb9d8bbe">
+      <driver-ref>mysql.8</driver-ref>
+      <synchronize>true</synchronize>
+      <remarks>Local development database for TASARA Beauty backend.</remarks>
+      <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mysql://localhost:3306/tasarabeauty</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <init-script>USE tasarabeauty;
+
+SHOW TABLES;
+
+SELECT
+    DATABASE() AS db,
+    USER() AS user;</init-script>
+    </data-source>
+  </component>
+</project>

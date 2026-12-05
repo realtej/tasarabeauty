@@ -1,0 +1,40 @@
+USE tasarabeauty;
+
+drop table products;
+CREATE TABLE IF NOT EXISTS `products` (
+    `id` VARCHAR(10) PRIMARY KEY,
+    `productName` VARCHAR(255) NOT NULL,
+    `shortDescription` VARCHAR(500) NOT NULL,
+    `fullDescription` TEXT NOT NULL,
+    `category` VARCHAR(50) NOT NULL,
+    `subCategory` VARCHAR(50) NOT NULL,
+    `brand` VARCHAR(50) NOT NULL,
+    `price` DECIMAL(10 , 2 ) NOT NULL,
+    `discountPrice` DECIMAL(10 , 2 ) NOT NULL,
+    `discountPercentage` INT NOT NULL,
+    `stockQuantity` INT NOT NULL,
+    `inStock` BOOLEAN NOT NULL,
+    `thumbnailImage` VARCHAR(255) NOT NULL,
+    `image1` VARCHAR(255) NOT NULL,
+    `image2` VARCHAR(255) NOT NULL,
+    `image3` VARCHAR(255) NOT NULL,
+    `skinType` VARCHAR(20) NOT NULL,
+    `hairType` VARCHAR(20) NOT NULL,
+    `shade` VARCHAR(30) NOT NULL,
+    `color` VARCHAR(20) NOT NULL,
+    `fragrance` VARCHAR(30) NOT NULL,
+    `ingredients` VARCHAR(500) NOT NULL,
+    `usageInstructions` VARCHAR(500) NOT NULL,
+    `benefits` VARCHAR(500) NOT NULL,
+    `weight` DECIMAL(10 , 2 ) NOT NULL,
+    `weightUnit` VARCHAR(5) NOT NULL,
+    `volume` VARCHAR(20) NOT NULL,
+    `size` VARCHAR(20) NOT NULL,
+    `averageRating` DECIMAL(2 , 1 ) NOT NULL,
+    `reviewCount` INT NOT NULL,
+    `active` BOOLEAN NOT NULL,
+    `featured` BOOLEAN NOT NULL,
+    `createdAt` DATETIME NOT NULL,
+    `updatedAt` DATETIME NOT NULL
+);
+select * from products;
